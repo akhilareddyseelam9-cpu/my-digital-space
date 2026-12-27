@@ -1,0 +1,31 @@
+#root:has(.auth) { width: 100%; align-self: stretch; }
+.auth { display: flex; min-height: 100vh; background: #f3f1fe; color: #17104d; }
+.auth-art { height: 100vh; width: auto; max-width: 62vw; object-fit: cover; object-position: left; display: block; }
+.auth-side { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 16px; }
+.auth-card { width: 100%; max-width: 430px; box-sizing: border-box; background: #fefcff; border-radius: 24px; padding: 20px 36px; text-align: center; box-shadow: 0 16px 40px rgba(49, 40, 140, 0.14); }
+.card-folder { width: 150px; max-width: 60%; }
+.auth-card h2 { font-size: 32px; margin: 0; }
+.auth .sub { color: #5b5891; margin: 4px 0 16px; }
+.field { display: flex; align-items: center; gap: 10px; border: 1px solid #d5d2ee; border-radius: 12px; padding: 0 14px; color: #6d6aa8; }
+.field:focus-within { border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15); }
+.auth .field input { flex: 1; min-width: 0; border: none; outline: none; background: transparent; padding: 14px 0; }
+.icon { width: 20px; height: 20px; flex: none; }
+.auth .eye { background: none; color: #4b4690; padding: 0; display: flex; }
+.row { display: flex; justify-content: space-between; align-items: center; font-size: 14px; }
+.auth .text { background: none; color: #4f21d6; padding: 0; text-decoration: underline; font-weight: 600; }
+.auth .main-btn { padding: 14px; font-size: 17px; font-weight: bold; border-radius: 12px; background: linear-gradient(90deg, #2440f5, #06c8e8); white-space: pre; }
+.or { display: flex; align-items: center; gap: 14px; margin: 12px 0; color: #5b5891; }
+.or::before, .or::after { content: ''; flex: 1; height: 1px; background: #c9c6e4; }
+.auth .google { width: 100%; background: white; color: #17104d; border: 1.5px solid #4b4690; border-radius: 12px; font-weight: 600; }
+.google b { color: #4285f4; margin-right: 10px; font-size: 19px; }
+.message { color: #be123c; margin: 8px 0 0; }
+.switch { margin: 14px 0 0; }
+.motto { margin-top: 16px; color: #5b3fe0; font-weight: bold; letter-spacing: 2px; }
+
+@media (max-width: 800px) {
+  .auth { flex-direction: column; background: #07123f; }
+  .auth-art { width: 100%; max-width: none; height: 230px; object-position: left 18%; }
+  .auth-side { padding: 16px; }
+  .auth-card { padding: 20px; }
+  .motto { color: #22d3ee; font-size: 13px; }
+}

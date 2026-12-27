@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0b1f3a;
+  background-image:
+    linear-gradient(rgba(56, 189, 248, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.12) 1px, transparent 1px);
+  background-size: 32px 32px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.login-box {
+  background: white;
+  color: #0f172a;
+  padding: 32px;
+  margin: 24px;
+  border-radius: 12px;
+  border-top: 6px solid #06b6d4;
+  box-shadow: 0 0 40px rgba(34, 211, 238, 0.35);
+  text-align: center;
+  width: 320px;
+}
+
+.login-page::before {
+  content: 'BUILD • LEARN • INNOVATE';
+  display: block;
+  font: bold 12px Consolas, monospace;
+  letter-spacing: 2px;
+  color: #0891b2;
+  margin-bottom: 12px;
+}
+
+.login-page::after {
+  content: 'Every big project starts with one small step.';
+  display: block;
+  font: italic 14px Georgia, serif;
+  color: #475569;
+  margin-top: 16px;
+}
+
+h1 {
+  color: #0b3b75;
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input,
+button {
+  padding: 11px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+}
+
+input:focus {
+  outline: 2px solid #06b6d4;
+}
+
+button {
+  background: linear-gradient(90deg, #1d4ed8, #0891b2);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.15);
+}
+
+.google-btn {
+  width: 100%;
+  background: white;
+  color: #333;
+  border: 1px solid #ccc;
+}
+
+.link-btn {
+  background: none;
+  color: #1d4ed8;
+  margin-top: 8px;
+}
+
+.dashboard {
+  width: 420px;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  background: #f0f9ff;
+  border-left: 5px solid #06b6d4;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+
+.quote {
+  font-size: 18px;
+  font-style: italic;
+  color: #334155;
+}
+
+.tag {
+  font: bold 12px Consolas, monospace;
+  letter-spacing: 2px;
+  color: #0891b2;
+}

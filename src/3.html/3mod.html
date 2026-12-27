@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Callback Function Example</h2>
+
+<p id="result"></p>
+
+<script>
+function display(callback) {
+    setTimeout(function() {
+        document.getElementById("result").innerHTML =
+        "Data loaded successfully!";
+        callback();
+    }, 2000);
+}
+
+function message() {
+    alert("Operation Completed!");
+}
+
+display(message);
+</script>
+
+</body>
+</html>

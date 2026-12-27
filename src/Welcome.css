@@ -1,0 +1,8 @@
+#root:has(.welcome) { width: 100%; align-self: stretch; }
+.welcome { min-height: 100vh; display: flex; justify-content: center; align-items: center; padding: 16px; box-sizing: border-box; background: radial-gradient(circle at 50% 90%, #1d4ed8, #07123f 65%); }
+.welcome-card { width: 100%; max-width: 480px; box-sizing: border-box; background: #fefcff; color: #17104d; border-radius: 24px; padding: 32px; text-align: center; box-shadow: 0 0 60px rgba(34, 211, 238, 0.35); }
+.welcome-card img { width: 180px; max-width: 70%; }
+.welcome-card h1 { color: #17104d; font-size: 34px; }
+.welcome-tag { color: #5b3fe0; font-weight: bold; letter-spacing: 2px; }
+.welcome-quote { font-size: 19px; font-style: italic; color: #2440f5; }
+.welcome-card button { width: 100%; margin-top: 12px; padding: 15px; font-size: 17px; font-weight: bold; border-radius: 12px; background: linear-gradient(90deg, #2440f5, #06c8e8); }
